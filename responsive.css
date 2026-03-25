@@ -1,0 +1,60 @@
+.navbar{
+    color: rgb(226, 214, 43); 
+    background-color: black;
+    padding: 5px; 
+    border:none;
+}
+
+.menu{ display: flex;
+    justify-content: flex-end; 
+    gap: 20px; color: bisque;}
+ul{ list-style: none;}
+.logo{ font-size: large; 
+    font-weight: bold}
+#hero{background-image: url(plat.jpg); background-position: center;
+  background-repeat: no-repeat; height: 400px;
+  background-size: cover;}
+h2{font-size: bold;
+text-align: center;
+color: beige;
+}
+.menu li a {
+  color: bisque;           /* couleur du texte */
+  text-decoration: none;   /* enlève le souligné */
+}
+.btn{ background-color: orange;
+    font-weight: bold;
+ font-size: 20px;
+border-radius: 15px;
+text-align: center; 
+padding: 5px;
+border: 2px solid;
+border-color: aqua;
+cursor: pointer; }
+.btn:hover { background-color: yellowgreen;
+text-align: center; justify-content: center;}
+
+.bouton { text-align: center; justify-content: center;
+
+}
+.la tortilla { text-align: center;
+}
+h2{ font-weight: bold; font-size: large; font-style: italic ; letter-spacing: 10px;text-align: center; color: black;}
+
+.card{ }
+form {margin-left: 5px;} 
+label, input, textarea {
+  display: block;
+  margin-bottom: 2px;
+}
+button { color: black;
+     border-color: blue;
+    cursor: pointer; 
+border-radius: 20px;}
+    button:hover{ background-color: blueviolet; color: blanchedalmond;}
+    form label{ font-weight: bold;}
+
+    footer{ background-color:black; text-align: center;color: white;}
+    ul li  { display: inline-block;}
+    .social-icons li  { margin: 0 10px;}
+    h1{ text-align: center; font-style: italic;}
